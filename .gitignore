@@ -1,0 +1,25 @@
+# Build artifacts
+build/
+cmake-build-*/
+*.o
+*.obj
+*.exe
+*.out
+
+# Licenses & local secrets
+*.lic
+gurobi.lic
+
+# Runtime outputs
+AllHCosts*.txt
+SecondaryInfo*.txt
+ExactCosts*.txt
+*.lp
+
+# OS / IDE clutter
+.DS_Store
+.vscode/ipch/
+.vs/
+*.user
+*.suo
+*.log
